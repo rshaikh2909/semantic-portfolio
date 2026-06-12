@@ -1,216 +1,264 @@
+
+
+
+:root {
+    --bg-color: #F3ECEC;
+    --text-color: #333;
+    --section-bg: #ffffff;
+    --primary-color: #335E4B;
+    --secondary-color: #2B5242;
+}
+
+.dark-mode {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --section-bg: #1e1e1e;
+    --primary-color: #4a8a6f;
+    --secondary-color: #335E4B;
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
 /* General Styles */
 
 body {
-font-family: Arial, sans-serif;
-margin: 0;
-padding: 0;
-line-height: 1.6;
-background-color: #F3ECEC;
-color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
 }
 
 /* Header */
 
 header {
-background: #335E4B;
-color: white;
-text-align: center;
-padding: 30px 20px;
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
 }
 
 header h1 {
-margin: 0;
-font-size: 2.2rem;
+    margin: 0;
+    font-size: 2.2rem;
 }
 
 header p {
-margin-top: 10px;
-font-size: 1.1rem;
+    margin-top: 10px;
+    font-size: 1.1rem;
 }
 
 /* Navigation */
 
 nav {
-background: #2B5242;
-padding: 15px;
+    background: var(--secondary-color);
+    padding: 15px;
 }
 
 nav ul {
-list-style: none;
-display: flex;
-justify-content: center;
-gap: 25px;
-margin: 0;
-padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
-color: white;
-text-decoration: none;
-font-weight: bold;
-transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
-color: #D9D4D4;
+    color: #D9D4D4;
 }
 
 /* Main Content */
 
 main {
-max-width: 1000px;
-margin: 30px auto;
-padding: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
 }
 
 /* Sections */
 
 section {
-background: white;
-padding: 25px;
-margin-bottom: 25px;
-border-radius: 10px;
-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: var(--section-bg);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 section h2 {
-color: #335E4B;
-margin-top: 0;
+    color: var(--primary-color);
+    margin-top: 0;
 }
 
-/* Projects */
+/* CSS Grid Layout for Projects */
+
+#projects {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+/* Project Cards */
 
 article {
-background: #fafafa;
-padding: 15px;
-margin-top: 15px;
-border-left: 5px solid #335E4B;
-border-radius: 5px;
-transition: all 0.3s ease;
+    background: var(--section-bg);
+    padding: 15px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 5px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 article:hover {
-transform: translateY(-3px);
-box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
-/* Skills List */
+/* Lists */
 
 ul {
-padding-left: 20px;
+    padding-left: 20px;
 }
 
 li {
-margin-bottom: 8px;
+    margin-bottom: 8px;
 }
 
 /* Links */
 
 main a {
-color: #335E4B;
-text-decoration: none;
-font-weight: bold;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
 }
 
 main a:hover {
-color: #2B5242;
+    color: var(--secondary-color);
 }
 
 /* Forms */
 
 input,
 textarea {
-width: 100%;
-max-width: 600px;
-padding: 12px;
-margin-top: 5px;
-border: 1px solid #ccc;
-border-radius: 5px;
-font-size: 16px;
-box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
 }
 
 input:focus,
 textarea:focus {
-border-color: #335E4B;
-outline: none;
-box-shadow: 0 0 5px rgba(51, 94, 75, 0.3);
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(51, 94, 75, 0.3);
 }
 
 /* Button */
 
 button {
-background-color: #335E4B;
-color: white;
-border: none;
-padding: 12px 24px;
-font-size: 16px;
-border-radius: 6px;
-cursor: pointer;
-transition: all 0.3s ease;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 button:hover {
-background-color: #2B5242;
-transform: translateY(-2px);
-box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
 }
 
 button:focus {
-outline: 3px solid #D9D4D4;
-outline-offset: 2px;
+    outline: 3px solid #D9D4D4;
+    outline-offset: 2px;
 }
 
 /* Footer */
 
 footer {
-background: #335E4B;
-color: white;
-text-align: center;
-padding: 20px;
-margin-top: 40px;
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
 }
 
 /* Accessibility Skip Link */
 
 .skip-link {
-position: absolute;
-left: -9999px;
+    position: absolute;
+    left: -9999px;
 }
 
 .skip-link:focus {
-left: 10px;
-top: 10px;
-background: white;
-color: black;
-padding: 10px;
-border: 2px solid black;
-z-index: 1000;
+    left: 10px;
+    top: 10px;
+    background: white;
+    color: black;
+    padding: 10px;
+    border: 2px solid black;
+    z-index: 1000;
 }
 
-/* Mobile Responsive */
+/* Responsive Images */
 
-@media (max-width: 768px) {
-
-```
-nav ul {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-}
-
-main {
-    padding: 15px;
-}
-
-section {
-    padding: 20px;
-}
-
-input,
-textarea {
+img {
     max-width: 100%;
+    height: auto;
 }
-```
 
+/* Tablet View */
+
+@media (min-width: 768px) {
+
+    #projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 25px;
+    }
 }
+
+/* Desktop View */
+
+@media (min-width: 1024px) {
+
+    #projects {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    main {
+        max-width: 1200px;
+    }
+}
+

@@ -1,85 +1,97 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact | Rodha Shaikh</title>
+    <title>Contact | Rodha Shaikh</title>
 
-<meta name="description" content="Contact Rodha Shaikh through the portfolio website.">
-<meta name="keywords" content="Contact, Portfolio, AI, Machine Learning">
-<meta name="author" content="Rodha Shaikh">
+    <meta name="description" content="Contact Rodha Shaikh through the portfolio website.">
+    <meta name="keywords" content="Contact, Portfolio, AI, Machine Learning">
+    <meta name="author" content="Rodha Shaikh">
 
-<link rel="stylesheet" href="style.css">
-
-
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
 
-<a href="#main-content" class="skip-link">
-    Skip to Main Content
-</a>
+    <header>
+        <h1>Rodha Shaikh</h1>
+        <p>AI/ML Student | Developer | Perpetual Learner</p>
 
-<header>
-    <h1>Rodha Shaikh</h1>
-    <p>AI/ML Engineering Student</p>
-</header>
+        <button id="theme-btn">🌙 Dark Mode</button>
+    </header>
 
-<nav aria-label="Main Navigation">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-<main id="main-content">
+    <main id="main-content">
 
-    <section>
-        <h2>Contact Me</h2>
+        <section>
+            <h2>Contact Me</h2>
 
-        <form aria-label="Contact Form">
+            <form aria-label="Contact Form">
 
-            <div>
-                <label for="name">Full Name</label><br>
-                <input type="text" id="name" name="name" required aria-required="true">
-            </div>
+                <div>
+                    <label for="name">Full Name</label><br>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
 
-            <br>
+                <br>
 
-            <div>
-                <label for="email">Email Address</label><br>
-                <input type="email" id="email" name="email" required aria-required="true">
-            </div>
+                <div>
+                    <label for="email">Email Address</label><br>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
 
-            <br>
+                <br>
 
-            <div>
-                <label for="message">Message</label><br>
-                <textarea id="message" name="message" rows="5" required></textarea>
-            </div>
+                <div>
+                    <label for="message">Message</label><br>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
 
-            <br>
+                <br>
 
-            <button type="submit">
-                Send Message
-            </button>
+                <button type="submit">
+                    Send Message
+                </button>
 
-        </form>
+            </form>
 
-    </section>
+        </section>
 
-</main>
+    </main>
 
-<footer>
-    <p>&copy; 2026 Rodha Shaikh</p>
-</footer>
+    <footer>
+        <p>&copy; 2026 Rodha Shaikh. All Rights Reserved.</p>
+    </footer>
 
+    <script>
+        const btn = document.getElementById("theme-btn");
+
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                btn.textContent = "☀️ Light Mode";
+            } else {
+                btn.textContent = "🌙 Dark Mode";
+            }
+        });
+    </script>
 
 </body>
-
 </html>
+

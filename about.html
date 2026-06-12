@@ -1,84 +1,99 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>About | Rodha Shaikh</title>
 
-<title>About | Rodha Shaikh</title>
+    <meta name="description" content="About Rodha Shaikh, AI/ML Engineering Student.">
+    <meta name="keywords" content="About, Portfolio, AI, Machine Learning, Skills">
+    <meta name="author" content="Rodha Shaikh">
 
-<meta name="description" content="About Rodha Shaikh, AI/ML Engineering Student.">
-<meta name="keywords" content="About, Portfolio, AI, Machine Learning, Skills">
-<meta name="author" content="Rodha Shaikh">
-
-<link rel="stylesheet" href="style.css">
-
-
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<a href="#main-content" class="skip-link">
-    Skip to Main Content
-</a>
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
 
-<header>
-    <h1>Rodha Shaikh</h1>
-    <p>AI/ML Engineering Student</p>
-</header>
+    <header>
+        <h1>Rodha Shaikh</h1>
+        <p>AI/ML Student | Developer | Perpetual Learner</p>
 
-<nav aria-label="Main Navigation">
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+        <button id="theme-btn">🌙 Dark Mode</button>
+    </header>
 
-<main id="main-content">
-
-    <section>
-        <h2>About Me:</h2>
-
-        <p>
-        
-            I blend the analytical world of Artificial Intelligence with the creative world of 
-            UI/UX design. Currently pursuing my Bachelor’s in Computer Science, I am dedicated to 
-            constantly practicing, upskilling, and absorbing new knowledge to build tech that is
-            intelligent, efficient, and beautifully accessible.
-        </p>
-    </section>
-
-    <section>
-        <h2>Education:</h2>
-
-        <p>
-            Bachelor of Engineering (B.E.) | Computer Science (AI/ML)
-            VIVA Institute of Technology | 2024 – 2028
-        </p>
-    </section>
-
-    <section>
-        <h2>Skills:</h2>
-
+    <nav aria-label="Main Navigation">
         <ul>
-            <li>Python</li>
-            <li>Machine Learning</li>
-            <li>HTML5</li>
-            <li>CSS</li>
-            <li>UI/UX</li>
-            <li>GitHub</li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
-    </section>
+    </nav>
 
-</main>
+    <main id="main-content">
 
-<footer>
-    <p>&copy; 2026 Rodha Shaikh</p>
-</footer>
+        <section>
+            <h2>About Me</h2>
+
+            <p>
+                I blend the analytical world of Artificial Intelligence with the creative world of UI/UX design.
+                Currently pursuing my Bachelor’s in Computer Science Engineering (AI & ML), I am dedicated to
+                continuously practicing, upskilling, and learning new technologies to build solutions that are
+                intelligent, efficient, and user-friendly.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+
+            <p>
+                <strong>Bachelor of Engineering (B.E.) in Computer Science Engineering (AI & ML)</strong><br>
+                VIVA Institute of Technology<br>
+                Mumbai University<br>
+                2024 – 2028
+            </p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+
+            <ul>
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Responsive Web Design</li>
+                <li>Git & GitHub</li>
+                <li>UI/UX Design</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rodha Shaikh. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById("theme-btn");
+
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                btn.textContent = "☀️ Light Mode";
+            } else {
+                btn.textContent = "🌙 Dark Mode";
+            }
+        });
+    </script>
 
 </body>
-
 </html>
+
